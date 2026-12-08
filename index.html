@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Creative Soul Studio designs low-poly 3D prop collections for streets, construction sites, warehouses and retail environments. See the collections and get asset support.">
+<title>Creative Soul Studio | Low-poly environment props</title>
+<link rel="icon" type="image/svg+xml" href="mark.svg">
+<style>
+:root{color-scheme:dark;--ink:#edf4f1;--muted:#aabbb7;--dark:#101919;--panel:#162323;--line:#354747;--mint:#a1efcf;--max:76rem;--pad:clamp(1.1rem,4vw,3.6rem)}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}body{margin:0;background:var(--dark);color:var(--ink);font:1rem/1.62 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:inherit;text-underline-offset:.18em}a:hover{color:var(--mint)}:focus-visible{outline:3px solid var(--mint);outline-offset:.3rem}
+img{width:100%;height:auto;display:block}h1,h2,h3,p,figure{margin:0}h1,h2,h3{line-height:1.08;text-wrap:balance}
+.wrap{width:min(100%,var(--max));margin-inline:auto;padding-inline:var(--pad)}
+.skip{position:absolute;left:1rem;top:-6rem;background:var(--mint);color:#101919;padding:.65rem 1rem;z-index:2}.skip:focus{top:1rem}
+.site-header{border-bottom:1px solid var(--line)}.header-row{min-height:5rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding-block:.85rem}
+.brand{display:inline-flex;align-items:center;gap:.8rem;text-decoration:none;font-weight:750;line-height:1.1;letter-spacing:.01em}.brand img{width:2.55rem;height:2.55rem}.brand small{display:block;color:var(--muted);font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;margin-top:.25rem}
+nav{display:flex;gap:clamp(.85rem,3vw,2rem);flex-wrap:wrap}nav a{font-size:.92rem;text-decoration:none;font-weight:650;color:var(--muted);padding-block:.4rem}
+.eyebrow{color:var(--mint);font-size:.85rem;text-transform:uppercase;letter-spacing:.14em;font-weight:800}
+.hero{display:grid;grid-template-columns:.86fr 1.14fr;align-items:center;gap:clamp(1.5rem,4.7vw,4.9rem);padding-block:clamp(2.3rem,7vw,6rem) clamp(2.1rem,5vw,4.3rem)}
+h1{font-size:clamp(2.6rem,5.6vw,5.35rem);letter-spacing:-.058em;margin:.65rem 0 1.1rem}
+.intro{font-size:clamp(1.04rem,1.45vw,1.2rem);color:var(--muted);max-width:35ch}
+.hero figure,.gallery-frame{border:1px solid var(--line);border-radius:.8rem;overflow:hidden;background:var(--panel)}
+.hero figure img{aspect-ratio:16/10;object-fit:cover}.caption{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:.7rem .95rem;color:var(--muted);font-size:.88rem}.caption b{color:var(--ink)}
+.btn{display:inline-block;background:var(--mint);color:#101919;border-radius:.45rem;padding:.68rem 1rem;text-decoration:none;font-weight:750;margin-top:1.4rem}.btn:hover{background:#c7ffe9;color:#101919}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--line);margin-bottom:clamp(2.4rem,6vw,4.8rem)}
+.stats span{padding:.9rem .85rem;text-align:center;color:var(--muted);font-size:.9rem}.stats span+span{border-left:1px solid var(--line)}.stats b{display:block;font-size:1.22rem;color:var(--ink)}
+section{scroll-margin-top:1rem}h2{font-size:clamp(2rem,4.4vw,3.65rem);letter-spacing:-.047em;margin:.33rem 0 .65rem}
+.lead{color:var(--muted);max-width:62ch;margin-bottom:1.5rem}
+.deck{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.15rem,2.8vw,2rem)}
+article{background:var(--panel);border:1px solid var(--line);border-radius:.8rem;overflow:hidden;display:flex;flex-direction:column}.stills{background:#263737;position:relative}
+.stills .scene{aspect-ratio:16/9;object-fit:cover}.stills .scene[hidden]{display:none}
+.toggle{display:flex;flex-wrap:wrap;gap:.35rem;padding:.52rem .65rem;background:#111d1d;border-top:1px solid var(--line)}
+.toggle[hidden]{display:none}button{font:inherit;cursor:pointer}.toggle button{padding:.28rem .8rem;border:1px solid transparent;color:var(--muted);background:transparent;border-radius:.35rem;font-weight:650}.toggle button:hover{color:var(--ink)}.toggle button[aria-pressed=true]{color:#132222;background:var(--mint);border-color:var(--mint)}
+.cardbody{display:grid;gap:.6rem;padding:clamp(.85rem,2.1vw,1.35rem)}h3{font-size:clamp(1.3rem,2.5vw,1.85rem);letter-spacing:-.028em}.muted{color:var(--muted)}
+.spec{font-size:.92rem;color:var(--mint);font-weight:650}.cardbody details{border-top:1px solid var(--line);padding-top:.62rem}.cardbody summary{cursor:pointer;font-weight:680}.cardbody details p{color:var(--muted);padding-top:.45rem}
+.lite,.help{margin-top:clamp(2.25rem,6vw,4.75rem);border-block:1px solid var(--line);padding-block:clamp(1.4rem,4vw,3.1rem);display:grid;gap:clamp(1.3rem,4vw,3rem);grid-template-columns:1.15fr .85fr;align-items:center}
+.lite img{border:1px solid var(--line);border-radius:.65rem}.help{grid-template-columns:1fr .75fr}.help p+p{margin-top:.65rem}.support-card{background:var(--panel);border:1px solid var(--line);padding:1.25rem;border-radius:.65rem}.support-card h3{margin-bottom:.6rem}.support-card a{margin-top:.8rem;display:inline-block;color:var(--mint);font-weight:700}
+footer{padding-block:1.4rem 2.1rem;color:var(--muted);font-size:.9rem}.footer-flex{display:flex;justify-content:space-between;gap:.65rem 1.5rem;flex-wrap:wrap}.manifest{display:none}
+@media(max-width:55rem){.hero{grid-template-columns:1fr 1fr;gap:1.45rem}.hero figure img{aspect-ratio:4/3}h1{font-size:clamp(2.2rem,6.1vw,4rem)}}
+@media(max-width:41rem){.hero,.deck,.lite,.help{grid-template-columns:1fr}.hero figure img{aspect-ratio:16/10}.hero{padding-top:2rem}.stats span{padding:.75rem .3rem;font-size:.82rem}.stats b{font-size:1rem}.lite img{max-width:33rem}.header-row{min-height:0}.caption{font-size:.83rem}.hero .intro{max-width:50ch}}
+@media(max-width:23rem){.caption{gap:.25rem}.stats b{font-size:.92rem}nav{gap:.75rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap header-row">
+<a class="brand" href="#top"><img src="mark.svg" width="48" height="48" alt=""><span>Creative Soul<small>Studio</small></span></a>
+<nav aria-label="Main navigation"><a href="#collections">Collections</a><a href="#urban-lite">Urban Lite</a><a href="#support">Support</a></nav>
+</div></header>
+<main id="main" class="wrap">
+<section class="hero" id="top" aria-labelledby="hero-title">
+<div><p class="eyebrow">Low-poly environment art</p><h1 id="hero-title">The props that make a place feel real.</h1><p class="intro">Creative Soul Studio designs 3D props for everyday spaces, from the first streetlight on the block to the last box on the warehouse shelf.</p><a class="btn" href="#collections">Explore the collections</a></div>
+<figure><img src="retail-night.webp" width="1472" height="920" alt="An isometric supermarket with illuminated refrigerators, aisles and checkout counters at night" fetchpriority="high"><figcaption class="caption"><b>Daylight Market</b><span>Supermarket &amp; Retail · Night scene</span></figcaption></figure>
+</section>
+<div class="stats" aria-label="Portfolio at a glance"><span><b>4</b> collections</span><span><b>180</b> props across full collections</span><span><b>Blender</b> renders of actual models</span></div>
+<section id="collections" aria-labelledby="collections-title">
+<p class="eyebrow">The prop library</p><h2 id="collections-title">Four settings, one visual style.</h2><p class="lead">Grounded proportions, clean silhouettes, and details that still read at game distance. Each scene below is a Blender render of actual collection geometry. Demo surroundings illustrate placement and are not necessarily included as individual props.</p>
+<div class="deck">
+<article aria-labelledby="urban-heading">
+<div class="stills">
+<img class="scene" src="urban.webp" width="1640" height="973" loading="lazy" alt="A streetscape with benches, lamps, traffic fixtures and shelters in daylight">
+<img class="scene" src="urban-night.webp" width="1640" height="973" loading="lazy" alt="A streetscape with benches, lamps, traffic fixtures and shelters at night" hidden>
+<div class="toggle" role="group" aria-label="Meridian Square lighting views" hidden><button type="button" aria-pressed="true">Day</button><button type="button" aria-pressed="false">Night</button></div>
+</div>
+<div class="cardbody"><p class="eyebrow">40 props · Vol. 1</p>
+<h3 id="urban-heading">Urban Street Props</h3><p class="muted">Streetlights, benches, traffic signals, shelters and everyday street furniture for building believable city blocks.</p><p class="spec">Streets, sidewalks and public spaces</p>
+<details><summary>Formats and validation</summary><p>FBX, OBJ and GLB exports. All 40 Unity prefabs verified in Built-in.</p></details></div></article>
+<article aria-labelledby="construction-heading">
+<div class="stills">
+<img class="scene" src="construction.webp" width="1640" height="1025" loading="lazy" alt="A construction site with barriers, machinery and an unfinished building in daylight">
+<img class="scene" src="construction-night.webp" width="1640" height="1025" loading="lazy" alt="A construction site with barriers, machinery and an unfinished building at night" hidden>
+<div class="toggle" role="group" aria-label="Foundry Lane lighting views" hidden><button type="button" aria-pressed="true">Day</button><button type="button" aria-pressed="false">Night</button></div>
+</div>
+<div class="cardbody"><p class="eyebrow">40 props · Vol. 1</p>
+<h3 id="construction-heading">Construction Site Props</h3><p class="muted">Barriers, modular scaffolding, ladders, hand tools and portable equipment for sites at different stages of construction.</p><p class="spec">Roadworks and active jobsites</p>
+<details><summary>Formats and validation</summary><p>FBX, OBJ and GLB exports. All 40 Unity prefabs verified in Built-in.</p></details></div></article>
+<article aria-labelledby="warehouse-heading">
+<div class="stills">
+<img class="scene" src="warehouse.webp" width="1540" height="962" loading="lazy" alt="An isometric warehouse with racks, stored boxes, a conveyor and handling equipment in daylight">
+<img class="scene" src="warehouse-night.webp" width="1540" height="962" loading="lazy" alt="An isometric warehouse with racks, stored boxes, a conveyor and handling equipment at night" hidden>
+<div class="toggle" role="group" aria-label="Dockline 03 lighting views" hidden><button type="button" aria-pressed="true">Day</button><button type="button" aria-pressed="false">Night</button></div>
+</div>
+<div class="cardbody"><p class="eyebrow">40 props · Vol. 1</p>
+<h3 id="warehouse-heading">Warehouse &amp; Logistics Props</h3><p class="muted">Modular racks and conveyors, crates, pallet loads and material-handling equipment for loading and storage scenes.</p><p class="spec">Stockrooms, loading docks and distribution centers</p>
+<details><summary>Formats and validation</summary><p>FBX, OBJ and GLB exports. All 40 Unity prefabs verified in Built-in; modular joints checked.</p></details></div></article>
+<article aria-labelledby="retail-heading">
+<div class="stills">
+<img class="scene" src="retail.webp" width="1472" height="920" loading="lazy" alt="An isometric supermarket with staffed-style checkout counters, shelving and refrigerators in daylight">
+<img class="scene" src="retail-night.webp" width="1472" height="920" loading="lazy" alt="An isometric supermarket with staffed-style checkout counters, shelving and refrigerators at night" hidden>
+<div class="toggle" role="group" aria-label="Daylight Market lighting views" hidden><button type="button" aria-pressed="true">Day</button><button type="button" aria-pressed="false">Night</button></div>
+</div>
+<div class="cardbody"><p class="eyebrow">60 props · Vol. 1</p>
+<h3 id="retail-heading">Supermarket &amp; Retail Props</h3><p class="muted">Modular shelving, refrigerators, checkout equipment, trolleys, and original packaging, with ready-to-use stocking arrangements.</p><p class="spec">Grocery stores and stocked aisles</p>
+<details><summary>Formats and validation</summary><p>FBX, OBJ and GLB exports. Blender reimports and Godot GLB imports verified. Unity prefab generation kit included; Unity Editor validation not claimed.</p></details></div></article>
+</div></section>
+<section class="lite" id="urban-lite" aria-labelledby="lite-title">
+<div><p class="eyebrow">Free edition · In preparation</p><h2 id="lite-title">Urban Street Props Lite</h2><p class="lead">Five everyday street props: streetlight, park bench, garbage bin, fixed bollard, and traffic cone. Includes a Unity demo, five prefabs with box colliders, and a shared 1024 × 1024 color atlas.</p><p class="spec">Tested in Unity 6000.3.28f1 · Built-in Render Pipeline</p><p class="muted">URP, HDRP, and other Unity versions have not been verified for this edition. Not yet available to download.</p></div>
+<img src="lite.webp" width="1200" height="630" alt="The five Urban Street Props Lite models arranged on a display base" loading="lazy">
+</section>
+<section class="help" id="support" aria-labelledby="support-title">
+<div><p class="eyebrow">Customer support</p><h2 id="support-title">Need help with a prop?</h2><p class="muted">For questions about installation, compatibility, or a specific asset, include the collection name, your engine version and render pipeline, and a short description of what happened. Screenshots help. Please don’t send credentials or private project files.</p></div>
+<div class="support-card"><h3>Contact the studio</h3><p class="muted">Email Creative Soul Studio for help with our 3D asset collections.</p><p><a href="mailto:creativesoul.studioinfo@gmail.com">creativesoul.studioinfo@gmail.com</a></p></div>
+</section>
+</main>
+<footer><div class="wrap footer-flex"><span>© 2026 Creative Soul Studio</span><span>3D environment art · Portfolio and support</span></div></footer>
+<script>
+for(const group of document.querySelectorAll('.stills')){
+  const controls=group.querySelector('.toggle');
+  const images=[...group.querySelectorAll('.scene')];
+  const options=[...controls.querySelectorAll('button')];
+  controls.hidden=false;
+  options.forEach((option, index)=>option.addEventListener('click',()=>{
+    images.forEach((image,i)=>{image.hidden=i!==index;});
+    options.forEach((button,i)=>button.setAttribute('aria-pressed',String(i===index)));
+  }));
+}
+</script>
+</body></html>
